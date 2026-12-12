@@ -116,7 +116,7 @@ jobs:
           components: rustfmt,clippy
       - name: Rust format
         uses: actions-rust-lang/rustfmt@4066006ec54a31931b9b1fddfd38f2fdf2d27143 # v1.1.2
-      - uses: clechasseur/rs-clippy-check@1e16925ceec49b64803a6abc5f6bbe79044c3bd4 # v6.0.4
+      - uses: clechasseur/rs-clippy-check@84e5f3ef2abf9165cee0ec59f0776c61137f9cbc # v6.1.3
         with:
           args: --all-features
 
